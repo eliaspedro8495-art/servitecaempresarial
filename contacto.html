@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | Serviteca Empresarial</title>
+  <meta name="description" content="Contacta a Serviteca Empresarial para cotizar programas de bienestar corporal corporativo en Ecuador." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark"></span><span class="brand-text">Serviteca <em>Empresarial</em></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle><span class="sr-only">Menú</span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" data-nav>
+        <a href="index.html">Explorar</a>
+        <a href="productos.html">Productos</a>
+        <a href="anuncios-ads.html">Anuncios Ads</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html" aria-current="page">Contacto</a>
+        <a class="nav-cta" href="#cotizar">Solicitar propuesta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container" id="cotizar">
+      <p class="eyebrow">Contacto</p>
+      <h1>Solicita una propuesta empresarial</h1>
+      <p class="lead">Respuesta orientativa en menos de 48 horas hábiles. Atención B2B en Ecuador.</p>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <form class="form" id="contacto-form">
+          <label>Nombre completo
+            <input name="nombre" required autocomplete="name" />
+          </label>
+          <label>Empresa
+            <input name="empresa" required />
+          </label>
+          <label>Correo corporativo
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+          <label>Teléfono / WhatsApp
+            <input type="tel" name="telefono" required autocomplete="tel" />
+          </label>
+          <label>Ciudad
+            <select name="ciudad" required>
+              <option value="">Selecciona</option>
+              <option>Quito</option>
+              <option>Guayaquil</option>
+              <option>Cuenca</option>
+              <option>Manta</option>
+              <option>Ambato</option>
+              <option>Otra ciudad Ecuador</option>
+            </select>
+          </label>
+          <label>Colaboradores estimados
+            <select name="tamano" required>
+              <option value="">Selecciona</option>
+              <option>1–50</option>
+              <option>51–200</option>
+              <option>201–500</option>
+              <option>500+</option>
+            </select>
+          </label>
+          <label>¿Qué necesitas?
+            <textarea name="mensaje" required placeholder="Ej.: masaje express 2 días al mes en sede norte"></textarea>
+          </label>
+          <label class="hint" style="display:flex;gap:.5rem;align-items:flex-start;font-weight:500">
+            <input type="checkbox" required style="margin-top:.3rem" />
+            <span>Acepto el tratamiento de datos según la <a href="legal/privacidad.html">Política de Privacidad</a>.</span>
+          </label>
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+          <p class="form-note">Al enviar, un asesor te contactará. Este formulario es demostrativo en la versión local.</p>
+          <p id="form-success" class="form-note" hidden style="color:var(--brand);font-weight:700">Gracias. Recibimos tu solicitud. Te contactaremos pronto.</p>
+        </form>
+
+        <div>
+          <article class="info-card" style="margin-bottom:1rem">
+            <h3>Datos de contacto</h3>
+            <p><strong>Email:</strong> <a href="mailto:contacto@servitecaempresarial.com">contacto@servitecaempresarial.com</a></p>
+            <p><strong>Teléfono:</strong> <a href="tel:+593999000000">+593 99 900 0000</a></p>
+            <p><strong>Horario:</strong> Lun–Vie 09:00–18:00 (hora Ecuador)</p>
+            <p><strong>Cobertura:</strong> Nacional con foco en Quito, Guayaquil y Cuenca</p>
+          </article>
+          <figure class="media-frame">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Oficina corporativa en Ecuador" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><p class="brand-text">Serviteca <em>Empresarial</em></p><p>Contacto comercial B2B.</p></div>
+      <div><h3>Explorar</h3><a href="index.html">Inicio</a><a href="productos.html">Productos</a><a href="anuncios-ads.html">Anuncios Ads</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div>
+      <div><h3>Legal</h3><a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad</a><a href="legal/terminos.html">Términos</a><a href="legal/cookies.html">Cookies</a></div>
+      <div><h3>Contacto</h3><p><a href="mailto:contacto@servitecaempresarial.com">contacto@servitecaempresarial.com</a></p></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2024–2026 Serviteca Empresarial.</p></div>
+  </footer>
+  <div id="cookie-banner" class="cookie-banner" hidden>
+    <p>Usamos cookies necesarias y de medición agregada.</p>
+    <div><a href="legal/cookies.html">Cookies</a><button type="button" class="btn btn-primary" data-accept-cookies>Aceptar</button></div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
